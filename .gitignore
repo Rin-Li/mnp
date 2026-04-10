@@ -6,9 +6,9 @@ __pycache__/
 .venv/
 
 # Data and outputs
-mnp2d/data/
-mnp2d/outputs/
-mnp2d/plots/
+data/
+outputs/
+plots/
 *.npz
 *.pth
 
