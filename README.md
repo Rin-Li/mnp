@@ -65,6 +65,12 @@ Outputs:
 - `plots/along_path/dist_step_*.png`: next-step distributions along a path
 - `plots/along_path/gmm_means.csv`: per-step expected value `E[x]` of the GMM
 
+## Example Result (2D Point Mass)
+
+Obstacle field with a planned path:
+
+![mnp path](assets/mnp_path.png)
+
 ### Deterministic mean rollout
 
 If you want to **use the GMM mean instead of sampling** at each step:
