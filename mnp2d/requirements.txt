@@ -1,0 +1,6 @@
+# Minimal deps for 2D MNP reproduction
+numpy>=1.22
+matplotlib>=3.6
+tqdm>=4.66
+# Install torch separately for your platform/CUDA
+# torch>=2.1

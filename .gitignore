@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Data and outputs
+mnp2d/data/
+mnp2d/outputs/
+mnp2d/plots/
+*.npz
+*.pth
+
+# OS
+.DS_Store
